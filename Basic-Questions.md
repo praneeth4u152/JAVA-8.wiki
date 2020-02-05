@@ -7,7 +7,9 @@ join() -- (public final void join(),         public final void join(long ms),   
 	Here there are two threads t1 and t2 running  then t1 calls t2.join() means t1 calls join method on t2 . then immediately t1 goes to wait and waits completion of t2 and after completion of t2 t1 gets chance based on priorities ... If we give ms then thread t1 is gng to wait tht much time .
 	While t1 is waiting there is hance of InterruptedException(checked exception) if some other thread interrupts . If waiting thread got interrupted then tht thread comes to runnable state .
 	May be t.join is called inside run of other thread
+
 -->Thread.currentThread() gives currentThread reference.
+
 -->
 sleep()
 	Thread.sleep() --(public static native voiid sleep(long ms),         public static void sleep(long ms,int ns))
@@ -30,16 +32,22 @@ sleep()
 -->Default priority of thread is 5(NORM_PRIORITY)
 
 -->Thread which is expecting for updation of snippet will call wait() inorder to wait till update happended
+
 -->Thread which is performing updation , after performing updation ill call notify(),notifyAll();
+
 -->wait(),notify(),notifyAll() present in Object class because Thread can call wait,notify,notifyAll method on any java object from synchronize area only so it is present on Object class
 	Thread when want to call wait/notify/notifyAll on any Object then Thread shud be owner of this object means if and only if thread has lock on this object else Thread raises IllegalMonitorStateException(runtime exception)
 	If a  Thread call wait() on any object then immediately thread goes to wait state and releases lock of tht object.
 	If a Thread call notify(),notifyAll() on any object then thread releases lock but may not be immediately and then waiting thread waits till it gets lock on tht object and continues .
 	
 -->public final void wait() throws InterruptedException
+
 -->public final native void wait(long ms) throws InterruptedException
+
 -->public final void wait(long ms,int ns) throws InterruptedException
+
 -->public final native void notify()
+
 -->public final native void notifyAll()
 
 
