@@ -2,14 +2,12 @@
 -->
 yield() 
 -------
-      Thread.yield()  : public static native void yeild()
-
+      Thread.yield()  -- public static native void yeild()
 	pause the execution of current thread which is running (yield is called in running thread) and give chance to other threads having same or higeher priority.If there is no waiting thread or all waiting threads have low priority then this threads continues
 
 join() 
 ------
       t.join() -- public final void join(), public final void join(long ms), public final void join(long ms,int ns)
-
 	waits until completion of currently executing thread and joins to the end of current running thread .
 	Here there are two threads t1 and t2 running  then t1 calls t2.join() means t1 calls join method on t2 . then immediately t1 goes to wait and waits completion of t2 and after completion of t2 t1 gets chance based on priorities ... If we give ms then thread t1 is gng to wait with specified time .
 	While t1 is waiting there is hance of InterruptedException(checked exception) if some other thread interrupts . If waiting thread got interrupted then tht thread comes to runnable state .
