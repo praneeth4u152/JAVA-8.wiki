@@ -16,6 +16,9 @@ Pipeline of Streams
 -------------------
 2 or more intermediate or terminal streams can be operated ona collection to form pipeline of streams .
 
+Stream can be traversed only once.
+If we try to traverse again we get "stream has already been operated upon or closed" exception
+
 IntStream.of(new int[] {4, 7, 1, 8, 3, 9, 7}).filter((int i) -> i > 5).distinct().forEach(System.out::println);	//returns sequential order of the stream output
 
 Before Java 8 we use external iteration but in streams we have a internal iteration which is performed using forEach method
