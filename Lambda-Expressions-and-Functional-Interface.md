@@ -1,5 +1,6 @@
 https://javaconceptoftheday.com/java-8-lambda-expressions/
 
+
 Lambda Expressions are the one which replacess the interface implementation class having only single method. This can be achieved using anonymous class as well so Lambda expression replaces anonymous class as well 
 
 (parameters) -> {statements}
