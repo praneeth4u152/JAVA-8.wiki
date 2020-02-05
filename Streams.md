@@ -1,5 +1,7 @@
 https://javaconceptoftheday.com/java-8-streams-beginners-guide/
 
+From JAVA 8 Collection interface introduced default method streams() to operate streams
+
 Inorder to store group of elements we use Collections 
 
 Inorder to process and filter data from Collection we use Streams
