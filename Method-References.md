@@ -18,7 +18,7 @@ https://i0.wp.com/javaconceptoftheday.com/wp-content/uploads/2019/03/Java8Method
 
 EX:
         //Here Integer is static class
-       Function<String, Integer> lambdaFunction = (String s) -> Integer.parseInt(s);
+        Function<String, Integer> lambdaFunction = (String s) -> Integer.parseInt(s);
         System.out.println(lambdaFunction.apply("12"));
          
         //Calling parseInt() method using method reference         
