@@ -1,5 +1,6 @@
 https://javaconceptoftheday.com/java-8-lambda-expressions/
 
+https://javaconceptoftheday.com/java-8-functional-interfaces/
 
 Lambda Expressions are the one which replacess the interface implementation class having only single method. This can be achieved using anonymous class as well so Lambda expression replaces anonymous class as well 
 
@@ -34,4 +35,4 @@ i.Test(s);
 After Java 8
 Inside Main Class
 -----------------
-interfacei = (s) -> {s.o.p(s)};
+interface i = (s) -> {s.o.p(s)};
