@@ -1,0 +1,1 @@
+forEach method accepts consumer interface as a parameter where this interface has accept method
